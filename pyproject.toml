@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "producer"
+version = "0.1.0"
+description = "Algorithmic music generation tool"
+requires-python = ">=3.9"
+dependencies = [
+    "midiutil>=1.2.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+producer = "producer.__main__:main"
