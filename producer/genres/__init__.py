@@ -27,3 +27,7 @@ def list_genres() -> List[str]:
 
 # Import genres to trigger registration
 from producer.genres import lofi  # noqa: F401, E402
+from producer.genres import house  # noqa: F401, E402
+from producer.genres import synthwave  # noqa: F401, E402
+from producer.genres import ambient  # noqa: F401, E402
+from producer.genres import jazz  # noqa: F401, E402
